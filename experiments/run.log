@@ -1,0 +1,174 @@
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=2.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=2.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=2.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=2.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=4.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=4.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=8.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=8.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=20.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=20.
+  warnings.warn(
+D:\anaconda3\lib\site-packages\sklearn\cluster\_kmeans.py:1382: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+Community Detection Experiments
+======================================================================
+Reproducing: Newman (2006) - Spectral Community Detection
+======================================================================
+======================================================================
+ACCURACY EXPERIMENTS
+======================================================================
+
+--- Dataset: Karate Club ---
+Nodes: 34, Edges: 78
+  Running Spectral...
+    Modularity: 0.3715, NMI: 0.8371694628777809
+  Running NormalizedCut...
+    Modularity: 0.3715, NMI: 0.8371694628777809
+  Running Louvain...
+    Modularity: -0.0297, NMI: 0.0026986903670697202
+  Running LabelPropagation...
+    Modularity: 0.3718, NMI: 0.6772430411026017
+
+--- Dataset: Dolphins ---
+Nodes: 62, Edges: 356
+  Running Spectral...
+    Modularity: 0.0769, NMI: 0.02924926961328029
+  Running NormalizedCut...
+    Modularity: 0.0219, NMI: 0.01729074742186192
+  Running Louvain...
+    Modularity: 0.0000, NMI: 0.2136015626765733
+  Running LabelPropagation...
+    Modularity: 0.0000, NMI: 0.2136015626765733
+
+--- Dataset: PlantedPartition100 ---
+Nodes: 100, Edges: 843
+  Running Spectral...
+    Modularity: 0.3472, NMI: 1.0
+  Running NormalizedCut...
+    Modularity: 0.3472, NMI: 1.0
+  Running Louvain...
+    Modularity: 0.0397, NMI: 0.04935595704614155
+  Running LabelPropagation...
+    Modularity: 0.3472, NMI: 1.0
+
+--- Dataset: PlantedPartition500 ---
+Nodes: 500, Edges: 21713
+  Running Spectral...
+    Modularity: 0.3589, NMI: 1.0
+  Running NormalizedCut...
+    Modularity: 0.3589, NMI: 1.0
+  Running Louvain...
+    Modularity: 0.0109, NMI: 0.008430415555549844
+  Running LabelPropagation...
+    Modularity: 0.3589, NMI: 1.0
+
+======================================================================
+SCALABILITY EXPERIMENTS
+======================================================================
+
+--- Graph Size: 100 nodes ---
+  Running Spectral... Runtime: 0.464s
+  Running NormalizedCut... Runtime: 0.485s
+  Running Louvain... Runtime: 0.067s
+
+--- Graph Size: 200 nodes ---
+  Running Spectral... Runtime: 0.508s
+  Running NormalizedCut... Runtime: 0.467s
+  Running Louvain... Runtime: 0.176s
+
+--- Graph Size: 500 nodes ---
+  Running Spectral... Runtime: 0.621s
+  Running NormalizedCut... Runtime: 0.453s
+  Running Louvain... Runtime: 0.672s
+
+--- Graph Size: 1000 nodes ---
+  Running Spectral... Runtime: 0.914s
+  Running NormalizedCut... Runtime: 0.408s
+  Running Louvain... Runtime: 2.126s
+
+--- Graph Size: 2000 nodes ---
+  Running Spectral... Runtime: 1.970s
+  Running NormalizedCut... Runtime: 0.557s
+  Running Louvain... Runtime: 3.360s
+
+--- Graph Size: 5000 nodes ---
+  Running Spectral... Runtime: 10.027s
+  Running NormalizedCut... Runtime: 2.236s
+  Running Louvain... Runtime: 25.780s
+
+======================================================================
+REPRODUCING NEWMAN (2006) RESULTS
+======================================================================
+
+Leading Eigenvector Method (Newman 2006):
+  Modularity: 0.3934
+  NMI: 0.5792
+  Communities: 4
+
+Spectral Method (2 clusters):
+  Modularity: 0.3715
+  NMI: 0.8372
+
+  Note: Newman (2006) reports modularity ~0.38 for Karate Club
+  Our result: 0.3715
+
+======================================================================
+RESULTS SUMMARY
+======================================================================
+
+Accuracy Results:
+                          modularity                ...           nmi          
+algorithm           LabelPropagation       Louvain  ... NormalizedCut  Spectral
+dataset                                             ...                        
+Dolphins                4.366046e-18  4.366046e-18  ...      0.017291  0.029249
+Karate Club             3.717949e-01 -2.966798e-02  ...      0.837169  0.837169
+PlantedPartition100     3.471981e-01  3.973270e-02  ...      1.000000  1.000000
+PlantedPartition500     3.588728e-01  1.089031e-02  ...      1.000000  1.000000
+
+[4 rows x 8 columns]
+
+Generating figures...
+Generating all figures...
+Saved figure to ../figures/nmi_comparison.png
+Saved figure to ../figures/modularity_comparison.png
+Saved figure to ../figures/scalability_linear.png
+Saved figure to ../figures/scalability_loglog.png
+Saved figure to ../figures/nmi_heatmap.png
+
+All figures saved to ../figures/
+
+======================================================================
+Experiments complete!
+Results saved to: results/
+Figures saved to: ../figures/
+======================================================================
